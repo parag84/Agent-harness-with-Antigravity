@@ -1,0 +1,68 @@
+{
+  "skills": {
+    "caveman": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "b51af74aacdadbc3c2d6bb79f05db58dc521854b87f7ffabd48faf286a81ed31",
+      "skillPath": "skills/caveman/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "finding-google-skills": {
+      "commit": "28e9c53a55d63aba90db1b675ed06f24278a6455",
+      "computedHash": "b085602a6b72847b124d74620fafc58f5fe8fcc0c8c4aa16e998f17717753ee5",
+      "skillPath": "skills/developers/finding-google-skills/SKILL.md",
+      "source": "google/skills",
+      "sourceType": "github"
+    },
+    "gcloud": {
+      "commit": "28e9c53a55d63aba90db1b675ed06f24278a6455",
+      "computedHash": "cc1b0f8fa627260076efbb31a830df8796bab3921cb24734d8960782aa3e7ead",
+      "skillPath": "skills/cloud/gcloud/SKILL.md",
+      "source": "google/skills",
+      "sourceType": "github"
+    },
+    "google-cloud-recipe-auth": {
+      "commit": "28e9c53a55d63aba90db1b675ed06f24278a6455",
+      "computedHash": "48939534f6df202162974e3325d3add030d2628cca8f48296541b457935b9a40",
+      "skillPath": "skills/cloud/google-cloud-recipe-auth/SKILL.md",
+      "source": "google/skills",
+      "sourceType": "github"
+    },
+    "google-cloud-recipe-onboarding": {
+      "commit": "28e9c53a55d63aba90db1b675ed06f24278a6455",
+      "computedHash": "bb4918d6f4e8eff6487f60d0c47c279a44b0620a18d50d05cbc751205affb87d",
+      "skillPath": "skills/cloud/google-cloud-recipe-onboarding/SKILL.md",
+      "source": "google/skills",
+      "sourceType": "github"
+    },
+    "grill-with-docs": {
+      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "computedHash": "02e258f41d210f9b2e7cce9faf62b3c59e8fcebe5d2736369c3cd07d471324f8",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "ponytail": {
+      "commit": "542ac6b59d2a178360218b27d3a4cd438fcea19e",
+      "computedHash": "56d72677aca02689ac89bd48734e8c19b40ab86716d1257eaf5f1238b43cda6b",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github"
+    },
+    "retrieving-developer-knowledge": {
+      "commit": "28e9c53a55d63aba90db1b675ed06f24278a6455",
+      "computedHash": "130d137cbead1ad770672289ad36e033ddf71889f8284aa6a1497033fcf0bb16",
+      "skillPath": "skills/developers/retrieving-developer-knowledge/SKILL.md",
+      "source": "google/skills",
+      "sourceType": "github"
+    },
+    "show-me": {
+      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "computedHash": "0904362ca0f13fc69d88822bb1e7a72f27fd80b992b57ef89ef8a12c3fecce35",
+      "skillPath": "plugins/show-me/skills/show-me/SKILL.md",
+      "source": "humanlayer/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
